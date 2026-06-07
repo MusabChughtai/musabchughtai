@@ -72,8 +72,11 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=musabchughtai&show_icons=true&count_private=true&hide_border=true&title_color=c0a062&icon_color=c0a062&text_color=9fa0ab&bg_color=0c0d10" alt="Musab's GitHub stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=musabchughtai&layout=compact&hide_border=true&title_color=c0a062&text_color=9fa0ab&bg_color=0c0d10" alt="Top languages" />
+  <img width="495" src="https://github-readme-stats-sigma-five.vercel.app/api?username=musabchughtai&show_icons=true&count_private=true&hide_border=true&title_color=c0a062&icon_color=c0a062&text_color=9fa0ab&bg_color=0c0d10" alt="Musab's GitHub stats" />
+</p>
+
+<p align="center">
+  <img width="495" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=musabchughtai&layout=compact&hide_border=true&langs_count=8&title_color=c0a062&icon_color=c0a062&text_color=9fa0ab&bg_color=0c0d10" alt="Top languages" />
 </p>
 
 <p align="center">
@@ -81,7 +84,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=musabchughtai&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=8" alt="GitHub trophies" />
+  <img src="https://github-profile-trophy-eight.vercel.app/?username=musabchughtai&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=8" alt="GitHub trophies" />
 </p>
 
 <!-- Contribution graph (commit stream over time) -->
